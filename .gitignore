@@ -2,3 +2,7 @@
 !/.gitignore
 !/studentmgmt/
 !/studentmgmt/**
+
+# Later, to include another folder:
+# !/DemoApp/
+# !/DemoApp/**
